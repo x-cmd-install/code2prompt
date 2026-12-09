@@ -1,3 +1,17 @@
+- repo: homebrew
+  srcname: code2prompt
+  visiblename: code2prompt
+  version: 4.3.0
+  origversion: null
+  status: newest
+  summary: CLI tool to convert your codebase into a single LLM prompt
+- repo: homebrew
+  srcname: code2prompt
+  visiblename: code2prompt
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: CLI tool to convert your codebase into a single LLM prompt
 - repo: altsisyphus
   srcname: code2prompt
   binnames:
@@ -69,20 +83,6 @@
     - yuri@freebsd.org
   categories:
     - misc
-- repo: homebrew
-  srcname: code2prompt
-  visiblename: code2prompt
-  version: 4.3.0
-  origversion: null
-  status: newest
-  summary: CLI tool to convert your codebase into a single LLM prompt
-- repo: homebrew
-  srcname: code2prompt
-  visiblename: code2prompt
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: CLI tool to convert your codebase into a single LLM prompt
 - repo: nix_stable_24_11
   srcname: code2prompt
   visiblename: code2prompt
@@ -120,6 +120,17 @@
   srcname: code2prompt
   visiblename: code2prompt
   version: 1.1.0
+  origversion: null
+  status: outdated
+  summary: CLI tool that converts your codebase into a single LLM prompt with a source tree, prompt templating, and token counting
+  maintainers:
+    - heisfer@refract.dev
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: code2prompt
+  visiblename: code2prompt
+  version: 4.2.0
   origversion: null
   status: outdated
   summary: CLI tool that converts your codebase into a single LLM prompt with a source tree, prompt templating, and token counting
