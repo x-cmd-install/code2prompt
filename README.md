@@ -38,22 +38,22 @@ Total: **34,715** lines of code across **123** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,784 · **Forks**: 460 · **Open issues**: 101 · **Contributors**: 38
+- **Stars**: 7,788 · **Forks**: 461 · **Open issues**: 101 · **Contributors**: 38
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 126 · **Open PRs**: 17 · **Closed issues**: 92 · **Open issues**: 9 · **Commits**: 712
+- **Releases**: 6 · **Merged PRs**: 126 · **Open PRs**: 19 · **Closed issues**: 92 · **Open issues**: 9 · **Commits**: 712
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 4 | 0 | 3 | 0 |
-| last60d | 2026-10-15 | 0 | 2 | 6 | 0 | 5 | 2 |
-| 90d | 2026-09-15 | 0 | 3 | 6 | 0 | 5 | 4 |
-| last180d | 2026-06-17 | 0 | 10 | 12 | 1 | 6 | 22 |
-| 360d | 2025-12-19 | 0 | 29 | 17 | 3 | 7 | 88 |
-| last720d | 2024-12-24 | 3 | 108 | 17 | 58 | 9 | 645 |
+| 30d | 2026-11-15 | 0 | 0 | 6 | 0 | 3 | 0 |
+| last60d | 2026-10-16 | 0 | 2 | 8 | 0 | 5 | 2 |
+| 90d | 2026-09-16 | 0 | 3 | 8 | 0 | 5 | 4 |
+| last180d | 2026-06-18 | 0 | 9 | 14 | 1 | 6 | 22 |
+| 360d | 2025-12-20 | 0 | 29 | 19 | 3 | 7 | 88 |
+| last720d | 2024-12-25 | 3 | 108 | 19 | 58 | 9 | 645 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for code2prompt lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:59:24Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:13:59Z._
