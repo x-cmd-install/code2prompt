@@ -1,17 +1,14 @@
-- repo: homebrew
+- repo: nix_stable_25_11
   srcname: code2prompt
   visiblename: code2prompt
-  version: 4.3.0
+  version: 1.1.0
   origversion: null
-  status: newest
-  summary: CLI tool to convert your codebase into a single LLM prompt
-- repo: homebrew
-  srcname: code2prompt
-  visiblename: code2prompt
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: CLI tool to convert your codebase into a single LLM prompt
+  status: outdated
+  summary: CLI tool that converts your codebase into a single LLM prompt with a source tree, prompt templating, and token counting
+  maintainers:
+    - heisfer@refract.dev
+  licenses:
+    - MIT
 - repo: altsisyphus
   srcname: code2prompt
   binnames:
@@ -76,13 +73,27 @@
   binname: code2prompt
   visiblename: misc/code2prompt
   version: 4.2.0
-  origversion: 4.2.0_5
+  origversion: 4.2.0_6
   status: outdated
   summary: CLI tool to convert your codebase into a LLM prompt
   maintainers:
     - yuri@freebsd.org
   categories:
     - misc
+- repo: homebrew
+  srcname: code2prompt
+  visiblename: code2prompt
+  version: 4.3.0
+  origversion: null
+  status: newest
+  summary: CLI tool to convert your codebase into a single LLM prompt
+- repo: homebrew
+  srcname: code2prompt
+  visiblename: code2prompt
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: CLI tool to convert your codebase into a single LLM prompt
 - repo: nix_stable_24_11
   srcname: code2prompt
   visiblename: code2prompt
@@ -101,17 +112,6 @@
   origversion: null
   status: outdated
   summary: A CLI tool that converts your codebase into a single LLM prompt with a source tree, prompt templating, and token counting
-  maintainers:
-    - heisfer@refract.dev
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: code2prompt
-  visiblename: code2prompt
-  version: 1.1.0
-  origversion: null
-  status: outdated
-  summary: CLI tool that converts your codebase into a single LLM prompt with a source tree, prompt templating, and token counting
   maintainers:
     - heisfer@refract.dev
   licenses:
