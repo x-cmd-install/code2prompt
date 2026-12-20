@@ -38,7 +38,7 @@ Total: **34,715** lines of code across **123** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,791 · **Forks**: 460 · **Open issues**: 101 · **Contributors**: 38
+- **Stars**: 7,793 · **Forks**: 459 · **Open issues**: 101 · **Contributors**: 38
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **34,715** lines of code across **123** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 6 | 0 | 3 | 0 |
-| last60d | 2026-10-20 | 0 | 2 | 8 | 0 | 4 | 2 |
-| 90d | 2026-09-20 | 0 | 3 | 8 | 0 | 5 | 4 |
-| last180d | 2026-06-22 | 0 | 9 | 11 | 1 | 6 | 22 |
-| 360d | 2025-12-24 | 0 | 27 | 19 | 2 | 7 | 88 |
-| last720d | 2024-12-29 | 3 | 106 | 19 | 58 | 9 | 639 |
+| 30d | 2026-11-20 | 0 | 0 | 6 | 0 | 3 | 0 |
+| last60d | 2026-10-21 | 0 | 2 | 8 | 0 | 4 | 2 |
+| 90d | 2026-09-21 | 0 | 3 | 8 | 0 | 5 | 4 |
+| last180d | 2026-06-23 | 0 | 9 | 11 | 1 | 6 | 22 |
+| 360d | 2025-12-25 | 0 | 27 | 19 | 2 | 7 | 88 |
+| last720d | 2024-12-30 | 3 | 106 | 19 | 58 | 9 | 639 |
 
 ## Release assets
 
@@ -64,15 +64,6 @@ Total: **34,715** lines of code across **123** files in the top 5 languages.
 | [code2prompt-x86_64-pc-windows-msvc.exe](https://github.com/mufeedvh/code2prompt/releases/download/v4.2.0/code2prompt-x86_64-pc-windows-msvc.exe) | 12.2 MiB | `native/win/x64` |
 | [code2prompt-x86_64-unknown-linux-gnu](https://github.com/mufeedvh/code2prompt/releases/download/v4.2.0/code2prompt-x86_64-unknown-linux-gnu) | 19.7 MiB | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/code2prompt). **3** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `4.3.0` | ✅ latest |
-| Nix unstable | `4.2.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for code2prompt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `code2prompt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -82,4 +73,4 @@ Install metadata for code2prompt lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:07:05Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:39:55Z._
