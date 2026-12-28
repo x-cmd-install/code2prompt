@@ -14,14 +14,14 @@ x install code2prompt
 
 ## Code insight
 
-Total: **35,714** lines of code across **154** files in the top 5 languages.
+Total: **39,663** lines of code across **171** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
+| Rust | 15,782 | 660 | 2,194 | 121 |
 | Svg | 15,357 | 7 | 342 | 23 |
-| Rust | 11,966 | 654 | 1,922 | 104 |
-| Yaml | 6,640 | 1 | 1,782 | 2 |
-| Handlebars | 544 | 0 | 96 | 16 |
+| Yaml | 6,754 | 1 | 1,807 | 2 |
+| Handlebars | 562 | 0 | 100 | 16 |
 | Python | 407 | 0 | 90 | 9 |
 
 ## Source
@@ -32,37 +32,37 @@ Total: **35,714** lines of code across **154** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.2.0` (2025-12-11)
-- **Last commit**: 2026-12-23
+- **Latest**: `v4.4.0` (2026-12-27)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 7,802 · **Forks**: 464 · **Open issues**: 102 · **Contributors**: 43
+- **Stars**: 7,803 · **Forks**: 468 · **Open issues**: 106 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 138 · **Open PRs**: 12 · **Closed issues**: 97 · **Open issues**: 5 · **Commits**: 762
+- **Releases**: 7 · **Merged PRs**: 157 · **Open PRs**: 6 · **Closed issues**: 104 · **Open issues**: 2 · **Commits**: 813
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 11 | 11 | 1 | 0 | 36 |
-| last60d | 2026-10-27 | 0 | 13 | 11 | 4 | 1 | 38 |
-| 90d | 2026-09-27 | 0 | 15 | 11 | 4 | 2 | 41 |
-| last180d | 2026-06-29 | 0 | 20 | 11 | 5 | 3 | 58 |
-| 360d | 2025-12-31 | 0 | 37 | 12 | 5 | 4 | 123 |
-| last720d | 2025-01-05 | 3 | 118 | 12 | 62 | 5 | 689 |
+| 30d | 2026-11-28 | 1 | 30 | 5 | 5 | 0 | 65 |
+| last60d | 2026-10-29 | 1 | 32 | 5 | 8 | 1 | 67 |
+| 90d | 2026-09-29 | 1 | 34 | 5 | 9 | 1 | 71 |
+| last180d | 2026-07-01 | 1 | 39 | 5 | 11 | 1 | 88 |
+| 360d | 2026-01-02 | 1 | 56 | 6 | 12 | 1 | 144 |
+| last720d | 2025-01-07 | 4 | 137 | 6 | 69 | 2 | 740 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [code2prompt-aarch64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v4.2.0/code2prompt-aarch64-apple-darwin) | 15.4 MiB | `native/darwin/arm64` |
-| [code2prompt-x86_64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v4.2.0/code2prompt-x86_64-apple-darwin) | 16.5 MiB | `native/darwin/x64` |
-| [code2prompt-x86_64-pc-windows-msvc.exe](https://github.com/mufeedvh/code2prompt/releases/download/v4.2.0/code2prompt-x86_64-pc-windows-msvc.exe) | 12.2 MiB | `native/win/x64` |
-| [code2prompt-x86_64-unknown-linux-gnu](https://github.com/mufeedvh/code2prompt/releases/download/v4.2.0/code2prompt-x86_64-unknown-linux-gnu) | 19.7 MiB | `native/linux/x64/glibc` |
+| [code2prompt-aarch64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-aarch64-apple-darwin) | 16.0 MiB | `native/darwin/arm64` |
+| [code2prompt-x86_64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-apple-darwin) | 17.0 MiB | `native/darwin/x64` |
+| [code2prompt-x86_64-pc-windows-msvc.exe](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-pc-windows-msvc.exe) | 12.4 MiB | `native/win/x64` |
+| [code2prompt-x86_64-unknown-linux-gnu](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-unknown-linux-gnu) | 20.4 MiB | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for code2prompt lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:46:53Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:24:32Z._
