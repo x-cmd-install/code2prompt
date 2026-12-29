@@ -14,15 +14,15 @@ x install code2prompt
 
 ## Code insight
 
-Total: **39,663** lines of code across **171** files in the top 5 languages.
+Total: **41,519** lines of code across **182** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 15,782 | 660 | 2,194 | 121 |
-| Svg | 15,357 | 7 | 342 | 23 |
-| Yaml | 6,754 | 1 | 1,807 | 2 |
+| Rust | 17,278 | 673 | 2,383 | 130 |
+| Svg | 15,359 | 7 | 342 | 25 |
+| Yaml | 6,781 | 1 | 1,815 | 2 |
 | Handlebars | 562 | 0 | 100 | 16 |
-| Python | 407 | 0 | 90 | 9 |
+| Python | 431 | 0 | 95 | 9 |
 
 ## Source
 
@@ -38,22 +38,22 @@ Total: **39,663** lines of code across **171** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,803 · **Forks**: 468 · **Open issues**: 106 · **Contributors**: 49
+- **Stars**: 7,805 · **Forks**: 470 · **Open issues**: 106 · **Contributors**: 52
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 157 · **Open PRs**: 6 · **Closed issues**: 104 · **Open issues**: 2 · **Commits**: 813
+- **Releases**: 7 · **Merged PRs**: 162 · **Open PRs**: 3 · **Closed issues**: 105 · **Open issues**: 1 · **Commits**: 829
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 30 | 5 | 5 | 0 | 65 |
-| last60d | 2026-10-29 | 1 | 32 | 5 | 8 | 1 | 67 |
-| 90d | 2026-09-29 | 1 | 34 | 5 | 9 | 1 | 71 |
-| last180d | 2026-07-01 | 1 | 39 | 5 | 11 | 1 | 88 |
-| 360d | 2026-01-02 | 1 | 56 | 6 | 12 | 1 | 144 |
-| last720d | 2025-01-07 | 4 | 137 | 6 | 69 | 2 | 740 |
+| 30d | 2026-11-29 | 1 | 35 | 3 | 5 | 0 | 0 |
+| last60d | 2026-10-30 | 1 | 36 | 3 | 9 | 0 | 0 |
+| 90d | 2026-09-30 | 1 | 39 | 3 | 10 | 0 | 0 |
+| last180d | 2026-07-02 | 1 | 44 | 3 | 12 | 0 | 0 |
+| 360d | 2026-01-03 | 1 | 61 | 3 | 13 | 0 | 0 |
+| last720d | 2025-01-08 | 4 | 142 | 3 | 70 | 1 | 756 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for code2prompt lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:24:32Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:15:10Z._
