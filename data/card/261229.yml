@@ -1,0 +1,162 @@
+about:
+  description: "A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting."
+  license: MIT
+  homepage: https://code2prompt.dev
+  head: c4773bb
+  archived: false
+  latestVersion: "v4.4.0"
+  latestRelease: "v4.4.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-29T08:14:40Z
+timeline:
+  created: 2024-03-09
+  lastCommit: 2026-12-28
+  lastVersion: 2026-12-27
+  lastRelease: 2026-12-27
+  lastPrerelease: 
+popularity:
+  star: 7805
+  watcher: 42
+  fork: 470
+  release: 7
+  contributor: 52
+  pullRequest: 293
+  issue: 106
+language:
+  Rust: 761491
+  MDX: 600623
+  Astro: 46161
+  Handlebars: 20312
+  Python: 17677
+  CSS: 12112
+  JavaScript: 9618
+  TypeScript: 2671
+totalBytes: 1470665
+recent:
+  last30d:
+    since: 2026-11-29
+    release: 1
+    mergedPR: 35
+    openPR: 3
+    closedIssue: 5
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-30
+    release: 1
+    mergedPR: 36
+    openPR: 3
+    closedIssue: 9
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-30
+    release: 1
+    mergedPR: 39
+    openPR: 3
+    closedIssue: 10
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-07-02
+    release: 1
+    mergedPR: 44
+    openPR: 3
+    closedIssue: 12
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2026-01-03
+    release: 1
+    mergedPR: 61
+    openPR: 3
+    closedIssue: 13
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2025-01-08
+    release: 4
+    mergedPR: 142
+    openPR: 3
+    closedIssue: 70
+    openIssue: 1
+    commit: 756
+total:
+  release: 7
+  mergedPR: 162
+  openPR: 3
+  closedIssue: 105
+  openIssue: 1
+  commit: 829
+---
+path: /home/runner/.x-repo/github.com/mufeedvh/code2prompt
+collectedAt: 2026-12-29T08:14:42Z
+loc:
+  Rust:
+    code: 17278
+    comments: 673
+    blanks: 2383
+    files: 130
+  Svg:
+    code: 15359
+    comments: 7
+    blanks: 342
+    files: 25
+  Yaml:
+    code: 6781
+    comments: 1
+    blanks: 1815
+    files: 2
+  Handlebars:
+    code: 562
+    comments: 0
+    blanks: 100
+    files: 16
+  Python:
+    code: 431
+    comments: 0
+    blanks: 95
+    files: 9
+  Css:
+    code: 406
+    comments: 10
+    blanks: 55
+    files: 5
+  Toml:
+    code: 281
+    comments: 9
+    blanks: 24
+    files: 6
+  JavaScript:
+    code: 265
+    comments: 18
+    blanks: 12
+    files: 6
+  TypeScript:
+    code: 79
+    comments: 0
+    blanks: 9
+    files: 4
+  Json:
+    code: 77
+    comments: 0
+    blanks: 0
+    files: 3
+  Markdown:
+    code: 0
+    comments: 1700
+    blanks: 779
+    files: 49
+  Text:
+    code: 0
+    comments: 34
+    blanks: 3
+    files: 12
+total:
+  code: 41721
+  comments: 3722
+  blanks: 5948
+  files: 267
+---
+
+---
