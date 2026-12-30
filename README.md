@@ -14,11 +14,11 @@ x install code2prompt
 
 ## Code insight
 
-Total: **41,519** lines of code across **182** files in the top 5 languages.
+Total: **41,637** lines of code across **182** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 17,278 | 673 | 2,383 | 130 |
+| Rust | 17,396 | 675 | 2,393 | 130 |
 | Svg | 15,359 | 7 | 342 | 25 |
 | Yaml | 6,781 | 1 | 1,815 | 2 |
 | Handlebars | 562 | 0 | 100 | 16 |
@@ -32,37 +32,37 @@ Total: **41,519** lines of code across **182** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.4.0` (2026-12-27)
-- **Last commit**: 2026-12-28
+- **Latest**: `v5.0.0` (2026-12-29)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 7,805 · **Forks**: 470 · **Open issues**: 106 · **Contributors**: 52
+- **Stars**: 7,804 · **Forks**: 472 · **Open issues**: 106 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 162 · **Open PRs**: 3 · **Closed issues**: 105 · **Open issues**: 1 · **Commits**: 829
+- **Releases**: 8 · **Merged PRs**: 165 · **Open PRs**: 3 · **Closed issues**: 105 · **Open issues**: 1 · **Commits**: 839
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 35 | 3 | 5 | 0 | 0 |
-| last60d | 2026-10-30 | 1 | 36 | 3 | 9 | 0 | 0 |
-| 90d | 2026-09-30 | 1 | 39 | 3 | 10 | 0 | 0 |
-| last180d | 2026-07-02 | 1 | 44 | 3 | 12 | 0 | 0 |
-| 360d | 2026-01-03 | 1 | 61 | 3 | 13 | 0 | 0 |
-| last720d | 2025-01-08 | 4 | 142 | 3 | 70 | 1 | 756 |
+| 30d | 2026-11-30 | 2 | 38 | 3 | 5 | 0 | 82 |
+| last60d | 2026-10-31 | 2 | 39 | 3 | 9 | 0 | 84 |
+| 90d | 2026-10-01 | 2 | 42 | 3 | 10 | 0 | 88 |
+| last180d | 2026-07-03 | 2 | 47 | 3 | 12 | 0 | 105 |
+| 360d | 2026-01-04 | 2 | 64 | 3 | 13 | 0 | 161 |
+| last720d | 2025-01-09 | 5 | 145 | 3 | 70 | 1 | 766 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [code2prompt-aarch64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-aarch64-apple-darwin) | 16.0 MiB | `native/darwin/arm64` |
-| [code2prompt-x86_64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-apple-darwin) | 17.0 MiB | `native/darwin/x64` |
-| [code2prompt-x86_64-pc-windows-msvc.exe](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-pc-windows-msvc.exe) | 12.4 MiB | `native/win/x64` |
-| [code2prompt-x86_64-unknown-linux-gnu](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-unknown-linux-gnu) | 20.4 MiB | `native/linux/x64/glibc` |
+| [code2prompt-aarch64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-aarch64-apple-darwin) | 16.3 MiB | `native/darwin/arm64` |
+| [code2prompt-x86_64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-apple-darwin) | 17.3 MiB | `native/darwin/x64` |
+| [code2prompt-x86_64-pc-windows-msvc.exe](https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-pc-windows-msvc.exe) | 12.6 MiB | `native/win/x64` |
+| [code2prompt-x86_64-unknown-linux-gnu](https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-unknown-linux-gnu) | 21.2 MiB | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for code2prompt lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:15:10Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:15:21Z._

@@ -14,11 +14,11 @@ x install code2prompt
 
 ## 代码洞察
 
-合计: **41,519** 行代码（覆盖前 5 种语言、共 **182** 个文件）。
+合计: **41,637** 行代码（覆盖前 5 种语言、共 **182** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 17,278 | 673 | 2,383 | 130 |
+| Rust | 17,396 | 675 | 2,393 | 130 |
 | Svg | 15,359 | 7 | 342 | 25 |
 | Yaml | 6,781 | 1 | 1,815 | 2 |
 | Handlebars | 562 | 0 | 100 | 16 |
@@ -32,37 +32,37 @@ x install code2prompt
 
 ## 发布
 
-- **最新版本**: `v4.4.0` (2026-12-27)
-- **最近提交**: 2026-12-28
+- **最新版本**: `v5.0.0` (2026-12-29)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 7,805 · **Fork**: 470 · **开放 issue**: 106 · **贡献者**: 52
+- **Star**: 7,804 · **Fork**: 472 · **开放 issue**: 106 · **贡献者**: 53
 
 ## 累计统计
 
-- **发布数**: 7 · **已合并 PR**: 162 · **开放 PR**: 3 · **已关闭 issue**: 105 · **开放 issue**: 1 · **提交数**: 829
+- **发布数**: 8 · **已合并 PR**: 165 · **开放 PR**: 3 · **已关闭 issue**: 105 · **开放 issue**: 1 · **提交数**: 839
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 35 | 3 | 5 | 0 | 0 |
-| last60d | 2026-10-30 | 1 | 36 | 3 | 9 | 0 | 0 |
-| 90d | 2026-09-30 | 1 | 39 | 3 | 10 | 0 | 0 |
-| last180d | 2026-07-02 | 1 | 44 | 3 | 12 | 0 | 0 |
-| 360d | 2026-01-03 | 1 | 61 | 3 | 13 | 0 | 0 |
-| last720d | 2025-01-08 | 4 | 142 | 3 | 70 | 1 | 756 |
+| 30d | 2026-11-30 | 2 | 38 | 3 | 5 | 0 | 82 |
+| last60d | 2026-10-31 | 2 | 39 | 3 | 9 | 0 | 84 |
+| 90d | 2026-10-01 | 2 | 42 | 3 | 10 | 0 | 88 |
+| last180d | 2026-07-03 | 2 | 47 | 3 | 12 | 0 | 105 |
+| 360d | 2026-01-04 | 2 | 64 | 3 | 13 | 0 | 161 |
+| last720d | 2025-01-09 | 5 | 145 | 3 | 70 | 1 | 766 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [code2prompt-aarch64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-aarch64-apple-darwin) | 16.0 MiB | `native/darwin/arm64` |
-| [code2prompt-x86_64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-apple-darwin) | 17.0 MiB | `native/darwin/x64` |
-| [code2prompt-x86_64-pc-windows-msvc.exe](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-pc-windows-msvc.exe) | 12.4 MiB | `native/win/x64` |
-| [code2prompt-x86_64-unknown-linux-gnu](https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-unknown-linux-gnu) | 20.4 MiB | `native/linux/x64/glibc` |
+| [code2prompt-aarch64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-aarch64-apple-darwin) | 16.3 MiB | `native/darwin/arm64` |
+| [code2prompt-x86_64-apple-darwin](https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-apple-darwin) | 17.3 MiB | `native/darwin/x64` |
+| [code2prompt-x86_64-pc-windows-msvc.exe](https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-pc-windows-msvc.exe) | 12.6 MiB | `native/win/x64` |
+| [code2prompt-x86_64-unknown-linux-gnu](https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-unknown-linux-gnu) | 21.2 MiB | `native/linux/x64/glibc` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ code2prompt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:15:11Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:15:21Z._
