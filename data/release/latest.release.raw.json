@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/499078070",
-  "assets_url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/499078070/assets",
-  "upload_url": "https://uploads.github.com/repos/mufeedvh/code2prompt/releases/499078070/assets{?name,label}",
-  "html_url": "https://github.com/mufeedvh/code2prompt/releases/tag/v4.4.0",
-  "id": 499078070,
+  "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/502357544",
+  "assets_url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/502357544/assets",
+  "upload_url": "https://uploads.github.com/repos/mufeedvh/code2prompt/releases/502357544/assets{?name,label}",
+  "html_url": "https://github.com/mufeedvh/code2prompt/releases/tag/v5.0.0",
+  "id": 502357544,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOLd6edc4dv1O2",
-  "tag_name": "v4.4.0",
+  "node_id": "RE_kwDOLd6edc4d8V4o",
+  "tag_name": "v5.0.0",
   "target_commitish": "main",
-  "name": "Release refs/tags/v4.4.0",
+  "name": "Release refs/tags/v5.0.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-27T01:52:12Z",
-  "updated_at": "2026-12-27T02:02:36Z",
-  "published_at": "2026-12-27T02:02:36Z",
+  "created_at": "2026-12-29T12:13:58Z",
+  "updated_at": "2026-12-29T12:29:06Z",
+  "published_at": "2026-12-29T12:29:06Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/assets/949769032",
-      "id": 949769032,
-      "node_id": "RA_kwDOLd6edc44nFNI",
+      "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/assets/964975598",
+      "id": 964975598,
+      "node_id": "RA_kwDOLd6edc45hFvu",
       "name": "code2prompt-aarch64-apple-darwin",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 16770048,
-      "digest": "sha256:1afab2232ff51e21a42384415e0f5097bbcfbae74d36c89414f0dcffe02462b9",
-      "download_count": 15,
-      "created_at": "2026-12-27T02:02:23Z",
-      "updated_at": "2026-12-27T02:02:24Z",
-      "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-aarch64-apple-darwin"
+      "size": 17068272,
+      "digest": "sha256:8c06fe594c522dff45fec58c80fa62fe0a504a232f11e284cd22a42e5ecea375",
+      "download_count": 7,
+      "created_at": "2026-12-29T12:29:04Z",
+      "updated_at": "2026-12-29T12:29:06Z",
+      "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-aarch64-apple-darwin"
     },
     {
-      "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/assets/949769029",
-      "id": 949769029,
-      "node_id": "RA_kwDOLd6edc44nFNF",
+      "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/assets/964975597",
+      "id": 964975597,
+      "node_id": "RA_kwDOLd6edc45hFvt",
       "name": "code2prompt-x86_64-apple-darwin",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 17845888,
-      "digest": "sha256:3a33d9e9cee3a99992d7e836a99604e3cc0553a2df5cf8c34e4384a6f6cd6d13",
-      "download_count": 10,
-      "created_at": "2026-12-27T02:02:23Z",
-      "updated_at": "2026-12-27T02:02:24Z",
-      "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-apple-darwin"
+      "size": 18163216,
+      "digest": "sha256:ac4ebe4d106402777d9c48cabd1676a021ee0b4cebc4ca832ae4c505ce1ccba8",
+      "download_count": 5,
+      "created_at": "2026-12-29T12:29:04Z",
+      "updated_at": "2026-12-29T12:29:06Z",
+      "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-apple-darwin"
     },
     {
-      "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/assets/949769031",
-      "id": 949769031,
-      "node_id": "RA_kwDOLd6edc44nFNH",
+      "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/assets/964975591",
+      "id": 964975591,
+      "node_id": "RA_kwDOLd6edc45hFvn",
       "name": "code2prompt-x86_64-pc-windows-msvc.exe",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/x-msdos-program",
       "state": "uploaded",
-      "size": 12988928,
-      "digest": "sha256:2ed5277c9260053df223f1f1e6b8c1cdae92f0113d330185b48bfaff3e1ee8b6",
-      "download_count": 28,
-      "created_at": "2026-12-27T02:02:23Z",
-      "updated_at": "2026-12-27T02:02:25Z",
-      "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-pc-windows-msvc.exe"
+      "size": 13240832,
+      "digest": "sha256:47f5129879e8b1e61bdcdef199c155538098cc939663dd010feb4c33f42f5c3d",
+      "download_count": 14,
+      "created_at": "2026-12-29T12:29:04Z",
+      "updated_at": "2026-12-29T12:29:05Z",
+      "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-pc-windows-msvc.exe"
     },
     {
-      "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/assets/949769034",
-      "id": 949769034,
-      "node_id": "RA_kwDOLd6edc44nFNK",
+      "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/assets/964975592",
+      "id": 964975592,
+      "node_id": "RA_kwDOLd6edc45hFvo",
       "name": "code2prompt-x86_64-unknown-linux-gnu",
       "label": "",
       "uploader": {
@@ -173,15 +173,27 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 21424152,
-      "digest": "sha256:f6cafbc43390d9f76c1d86c8e1c07ab71837e3bc9488912a183710acc99ba007",
-      "download_count": 37,
-      "created_at": "2026-12-27T02:02:23Z",
-      "updated_at": "2026-12-27T02:02:35Z",
-      "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v4.4.0/code2prompt-x86_64-unknown-linux-gnu"
+      "size": 22276552,
+      "digest": "sha256:ed4236fb13838af50551d94197fd4c067332ebae433c06024094df4ec6da1e6f",
+      "download_count": 19,
+      "created_at": "2026-12-29T12:29:04Z",
+      "updated_at": "2026-12-29T12:29:06Z",
+      "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-unknown-linux-gnu"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/mufeedvh/code2prompt/tarball/v4.4.0",
-  "zipball_url": "https://api.github.com/repos/mufeedvh/code2prompt/zipball/v4.4.0",
-  "body": "Automatically generated release for refs/tags/v4.4.0"
+  "tarball_url": "https://api.github.com/repos/mufeedvh/code2prompt/tarball/v5.0.0",
+  "zipball_url": "https://api.github.com/repos/mufeedvh/code2prompt/zipball/v5.0.0",
+  "body": "Automatically generated release for refs/tags/v5.0.0",
+  "reactions": {
+    "url": "https://api.github.com/repos/mufeedvh/code2prompt/releases/502357544/reactions",
+    "total_count": 4,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 1,
+    "confused": 0,
+    "heart": 1,
+    "rocket": 1,
+    "eyes": 1
+  }
 }
