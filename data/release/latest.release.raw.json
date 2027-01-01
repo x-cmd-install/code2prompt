@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 17068272,
       "digest": "sha256:8c06fe594c522dff45fec58c80fa62fe0a504a232f11e284cd22a42e5ecea375",
-      "download_count": 14,
+      "download_count": 19,
       "created_at": "2026-12-29T12:29:04Z",
       "updated_at": "2026-12-29T12:29:06Z",
       "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-aarch64-apple-darwin"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 18163216,
       "digest": "sha256:ac4ebe4d106402777d9c48cabd1676a021ee0b4cebc4ca832ae4c505ce1ccba8",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-29T12:29:04Z",
       "updated_at": "2026-12-29T12:29:06Z",
       "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-apple-darwin"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 13240832,
       "digest": "sha256:47f5129879e8b1e61bdcdef199c155538098cc939663dd010feb4c33f42f5c3d",
-      "download_count": 28,
+      "download_count": 38,
       "created_at": "2026-12-29T12:29:04Z",
       "updated_at": "2026-12-29T12:29:05Z",
       "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-pc-windows-msvc.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 22276552,
       "digest": "sha256:ed4236fb13838af50551d94197fd4c067332ebae433c06024094df4ec6da1e6f",
-      "download_count": 29,
+      "download_count": 44,
       "created_at": "2026-12-29T12:29:04Z",
       "updated_at": "2026-12-29T12:29:06Z",
       "browser_download_url": "https://github.com/mufeedvh/code2prompt/releases/download/v5.0.0/code2prompt-x86_64-unknown-linux-gnu"
