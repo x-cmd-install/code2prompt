@@ -14,13 +14,13 @@ x install code2prompt
 
 ## Code insight
 
-Total: **41,776** lines of code across **182** files in the top 5 languages.
+Total: **42,052** lines of code across **182** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 17,524 | 677 | 2,406 | 130 |
+| Rust | 17,717 | 672 | 2,421 | 130 |
 | Svg | 15,359 | 7 | 342 | 25 |
-| Yaml | 6,781 | 1 | 1,815 | 2 |
+| Yaml | 6,855 | 1 | 1,815 | 2 |
 | Handlebars | 573 | 0 | 101 | 16 |
 | Python | 431 | 0 | 95 | 9 |
 
@@ -33,27 +33,27 @@ Total: **41,776** lines of code across **182** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.0.0` (2026-12-29)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 7,805 · **Forks**: 474 · **Open issues**: 106 · **Contributors**: 55
+- **Stars**: 7,804 · **Forks**: 483 · **Open issues**: 114 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 169 · **Open PRs**: 2 · **Closed issues**: 105 · **Open issues**: 1 · **Commits**: 847
+- **Releases**: 8 · **Merged PRs**: 178 · **Open PRs**: 12 · **Closed issues**: 109 · **Open issues**: 5 · **Commits**: 873
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 42 | 2 | 5 | 0 | 86 |
-| last60d | 2026-11-02 | 2 | 43 | 2 | 9 | 0 | 88 |
-| 90d | 2026-10-03 | 2 | 46 | 2 | 10 | 0 | 92 |
-| last180d | 2026-07-05 | 2 | 51 | 2 | 12 | 0 | 109 |
-| 360d | 2026-01-06 | 2 | 64 | 2 | 13 | 0 | 165 |
-| last720d | 2025-01-11 | 5 | 149 | 2 | 70 | 1 | 774 |
+| 30d | 2026-12-03 | 2 | 50 | 12 | 9 | 4 | 102 |
+| last60d | 2026-11-03 | 2 | 52 | 12 | 13 | 4 | 104 |
+| 90d | 2026-10-04 | 2 | 54 | 12 | 14 | 4 | 108 |
+| last180d | 2026-07-06 | 2 | 60 | 12 | 16 | 4 | 125 |
+| 360d | 2026-01-07 | 2 | 73 | 12 | 17 | 4 | 181 |
+| last720d | 2025-01-12 | 5 | 158 | 12 | 74 | 5 | 800 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for code2prompt lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:39:45Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:32:35Z._
